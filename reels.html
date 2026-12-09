@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ko" data-view="reels">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>포스팅 가이드</title>
+<meta name="claude:search" content="방문 인플루언서가 휴대폰으로 보는 포스팅 가이드 모음. 인스타그램, 네이버 블로그, 샤오홍슈(중국어), 릴스 촬영 가이드를 한 페이지씩 보여주고, 해시태그를 눌러 복사하고, 촬영 레퍼런스 영상과 매장 링크로 바로 이동할 수 있다. 크리스마스 카페 체험단 안내문, 협찬 가이드.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Noto+Sans+KR:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700&display=swap">
+<style>
+/* VOICE a warm, polite note handed to a guest at the table: short lines, big thumbs-friendly taps
+   IDEA the printed guide card from the counter, now in the guest's hand, one card per channel
+   PICTURE the deep-green "꼭 부탁드려요" tree band at the top of each guide, then the steps
+   COLOUR ivory ground, pine green #1F4A3A, berry red #B3322F accent, gold #E9C46A on green
+   TYPE Gowun Batang titles + Noto Sans KR text (Noto Serif/Sans SC for the Chinese guide)
+   LAYOUT one narrow column (max 560px), sections stacked, hashtags as tap-to-copy chips */
+:root{color-scheme:light dark;--bg:light-dark(#FBF7F0,#14201b);--card:light-dark(#ffffff,#1c2a24);--ink:light-dark(#2A2622,#f1ece4);--mute:light-dark(#5A534B,#b9b1a6);--line:light-dark(#E4DBCD,#33443c);--pine:light-dark(#1F4A3A,#8cc5ad);--band:#1F4A3A;--red:light-dark(#B3322F,#f0807b);--gold:#E9C46A;--chip:light-dark(#EFE7DA,#26362f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip}
+:lang(zh){font-family:"Noto Sans SC","Noto Sans KR",sans-serif}
+.wrap{max-width:560px;margin:0 auto;padding:28px 20px 48px}
+h1,h2{font-family:"Gowun Batang",serif;font-weight:700;color:var(--pine);margin:0;line-height:1.15;text-wrap:balance}
+:lang(zh) h1,:lang(zh) h2{font-family:"Noto Serif SC",serif}
+a{color:var(--pine)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;letter-spacing:.12em;color:var(--pine);margin-bottom:10px}
+.top a{letter-spacing:0;font-weight:500;color:var(--mute);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.hd h1{font-size:40px}
+.hd p{margin:8px 0 0;color:var(--mute)}
+.must{margin:22px 0 6px;background:var(--band);color:#FBF7F0;border-radius:18px;padding:18px 20px;display:flex;gap:16px;align-items:center}
+.must svg{flex:none}
+.must small{display:block;color:var(--gold);font-weight:700;font-size:13px;letter-spacing:.08em}
+.must b{font-size:19px;line-height:1.45}
+.sec{margin-top:30px}
+.sec h2{font-size:24px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:12px}
+.sec h2 span{font:700 14px "Noto Sans KR",sans-serif;color:var(--red)}
+.sec h2 em{font:400 14px "Noto Sans KR",sans-serif;color:var(--mute);font-style:normal}
+ul.b{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+ul.b li{position:relative;padding-left:19px}
+ul.b li::before{content:"";position:absolute;left:0;top:10px;width:7px;height:7px;border-radius:50%;background:var(--red)}
+p,li,dd{text-wrap:pretty;word-break:keep-all}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tile{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:14px 16px}
+.tile small{display:block;color:var(--mute);font-size:13px}
+.tile b{font-size:20px;color:var(--pine);white-space:nowrap}
+.tile b.r{color:var(--red)}
+.note{color:var(--mute);font-size:15px;margin:10px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.tag{min-height:44px;padding:0 16px;border:2px solid var(--pine);border-radius:999px;background:transparent;color:var(--pine);font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.tag:active{background:var(--chip)}
+.copyall{margin-top:12px;min-height:48px;width:100%;border:0;border-radius:12px;background:var(--pine);color:var(--bg);font-family:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.soft{display:inline-block;padding:4px 12px;border-radius:999px;background:var(--chip);font-size:15px;font-weight:500}
+.ex{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:12px 16px;margin-top:10px;font-weight:500;color:var(--pine)}
+.ex small{display:block;color:var(--mute);font-weight:700;font-size:12px}
+.info{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:4px 16px}
+.info div{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+.info div:first-child{border-top:0}
+.info dt{font-weight:700;color:var(--mute);font-size:14px}
+.info dd{margin:0}
+.types{display:grid;gap:12px}
+.ty{border-radius:18px;padding:20px;background:var(--card);border:1.5px solid var(--line)}
+.ty.a{background:var(--band);border-color:var(--band);color:#FBF7F0}
+.ty small{font-weight:700;letter-spacing:.12em;font-size:12px;color:var(--red)}
+.ty.a small{color:var(--gold)}
+.ty h3{margin:2px 0 0;font:700 26px "Gowun Batang",serif;color:var(--pine)}
+.ty.a h3{color:#FBF7F0}
+.ty p{margin:2px 0 12px;font-size:15px;opacity:.85}
+.ty ol{margin:0;padding:12px 0 0;border-top:1px solid rgba(128,128,128,.3);list-style:none;display:flex;flex-direction:column;gap:10px;counter-reset:n}
+.ty li{counter-increment:n;display:flex;gap:10px;align-items:center}
+.ty li::before{content:counter(n);flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;background:var(--red);color:#fff}
+.ty.a li::before{background:var(--gold);color:var(--band)}
+.links{display:grid;gap:10px}
+.lk{display:flex;align-items:center;justify-content:space-between;min-height:56px;padding:0 18px;border-radius:14px;background:var(--card);border:1.5px solid var(--line);text-decoration:none;color:var(--ink);font-weight:700}
+.lk span{font-weight:400;font-size:13px;color:var(--mute)}
+.lk.wait{border-style:dashed;color:var(--mute);pointer-events:none}
+.refs{display:grid;gap:10px}
+.rf{display:flex;gap:14px;align-items:center;padding:10px 14px 10px 10px;border-radius:14px;background:var(--card);border:1.5px solid var(--line);text-decoration:none;color:var(--ink)}
+.rf .th{flex:none;position:relative;width:64px;height:96px;border-radius:10px;overflow:hidden;background:linear-gradient(160deg,#2c6250,#1F4A3A);display:grid;place-items:center}
+.rf .th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rf .th svg{position:relative}
+.rf b{display:block;font-size:17px;line-height:1.35}
+.rf .go{display:inline-block;margin-top:8px;padding:6px 14px;border-radius:999px;background:var(--pine);color:var(--bg);font-size:14px;font-weight:700;white-space:nowrap}
+.thanks{margin-top:34px;padding-top:20px;border-top:1.5px solid var(--line);text-align:center;color:var(--mute);font-size:15px}
+.pick h1{font-size:36px}
+.pick .go{display:flex;justify-content:space-between;align-items:center;min-height:72px;padding:0 20px;margin-top:12px;border-radius:16px;background:var(--card);border:1.5px solid var(--line);text-decoration:none;color:var(--pine);font:700 20px "Gowun Batang",serif}
+.pick .go span{font:500 13px "Noto Sans KR",sans-serif;color:var(--mute)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:999px;font-size:15px;font-weight:500;transition:.25s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.view[hidden]{display:none}
+</style>
+
+<main class="wrap">
+
+<section class="view pick" id="v-home">
+  <div class="top"><span>POSTING GUIDE</span></div>
+  <h1>포스팅 가이드</h1>
+  <p class="note">올리실 채널을 골라주세요</p>
+  <a class="go" href="instagram.html">인플루언서 가이드 <span>인스타그램</span></a>
+  <a class="go" href="blog.html">블로그 가이드 <span>네이버 블로그</span></a>
+  <a class="go" href="xhs.html">小红书发布指南 <span>샤오홍슈</span></a>
+  <a class="go" href="reels.html">릴스 촬영 가이드 <span>유료 협업</span></a>
+</section>
+
+<section class="view" id="v-instagram" hidden>
+  <div class="top"><span>INSTAGRAM</span><a href="./">전체 가이드</a></div>
+  <div class="hd"><h1>인플루언서 가이드</h1><p>성수 크리스마스 카페 방문 후 인스타그램 업로드 안내</p></div>
+  <div class="must"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E9C46A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l4 5h-2l4 5h-2.5l3.5 5H5l3.5-5H6l4-5H8z"/><path d="M12 18v3"/></svg><div><small>꼭 부탁드려요</small><b>트리 앞에서 사진을 꼭 찍어주신 후 업로드해 주시면 감사하겠습니다</b></div></div>
+  <div class="sec"><h2><span>01</span>콘텐츠 형식</h2><ul class="b">
+    <li>가능하시다면 <b>릴스(영상)</b>로 올려주시면 정말 감사하겠습니다</li>
+    <li>저희 매장의 크리스마스 분위기가 잘 전해지도록 <b>트리, 머랭롤, 슈가볼</b> 중 하나 이상을 예쁘게 담아주세요</li>
+    <li>피드로 올리실 경우에는 트리, 머랭롤, 슈가볼 중 하나를 <b>첫 번째 사진</b>으로 넣어주시면 더 좋아요</li></ul></div>
+  <div class="sec"><h2><span>02</span>업로드 일정</h2><div class="tiles"><div class="tile"><small>업로드 기한</small><b>방문 후 3일 이내</b></div><div class="tile"><small>최종 마감</small><b class="r">12월 13일 (일)까지</b></div></div><p class="note">크리스마스 시즌에 더 많은 분들이 방문하실 수 있도록 조금 빠른 업로드를 부탁드려요</p></div>
+  <div class="sec"><h2><span>03</span>필수 해시태그<em>누르면 복사돼요</em></h2><div class="chips" data-tags="#성수동카페 #성수카페 #성수머랭롤 #성수크리스마스카페 #라망드부케"></div></div>
+  <div class="sec"><h2><span>04</span>촬영 레퍼런스<em>눌러서 영상을 볼 수 있어요</em></h2><div class="refs" data-refs></div></div>
+  <div class="sec"><h2><span>05</span>매장 바로가기</h2><div class="links" data-links></div></div>
+  <p class="thanks">바쁘신 와중에 소중한 시간 내어 방문해 주셔서 진심으로 감사드려요.<br>따뜻하고 즐거운 시간 보내고 가세요.</p>
+</section>
+
+<section class="view" id="v-blog" hidden>
+  <div class="top"><span>NAVER BLOG</span><a href="./">전체 가이드</a></div>
+  <div class="hd"><h1>블로그 가이드</h1><p>성수 크리스마스 카페 방문 후 네이버 블로그 업로드 안내</p></div>
+  <div class="must"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E9C46A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l4 5h-2l4 5h-2.5l3.5 5H5l3.5-5H6l4-5H8z"/><path d="M12 18v3"/></svg><div><small>꼭 부탁드려요</small><b>트리 앞에서 사진을 꼭 찍어주신 후 업로드해 주시면 감사하겠습니다</b></div></div>
+  <div class="sec"><h2><span>01</span>제목</h2><p style="margin:0">검색에 잘 걸리도록 제목에 <b>'성수동 카페'</b> 또는 <b>'성수 머랭롤'</b> 키워드를 꼭 넣어주세요</p><div class="ex"><small>예시</small>성수동 카페 [매장명] | 크리스마스 분위기 가득한 성수 머랭롤 맛집</div></div>
+  <div class="sec"><h2><span>02</span>본문 구성</h2><ul class="b">
+    <li>사진은 <b>15장 이상</b> 넉넉하게 담아주시면 감사하겠습니다</li>
+    <li><div>아래 사진은 꼭 넣어주세요<div class="chips" style="margin-top:8px"><span class="soft">외관(간판)</span><span class="soft">트리가 있는 매장 내부</span><span class="soft">머랭롤 · 슈가볼</span><span class="soft">메뉴판</span></div></div></li>
+    <li>짧은 영상을 하나 넣어주시면 더 좋아요</li>
+    <li>찾아오시기 쉽도록 <b>네이버 지도</b>도 함께 첨부 부탁드려요</li></ul></div>
+  <div class="sec"><h2><span>03</span>업로드 일정</h2><div class="tiles"><div class="tile"><small>업로드 기한</small><b>방문 후 3일 이내</b></div><div class="tile"><small>최종 마감</small><b class="r">12월 13일 (일)까지</b></div></div><p class="note">크리스마스 시즌에 더 많은 분들이 방문하실 수 있도록 조금 빠른 업로드를 부탁드려요</p></div>
+  <div class="sec"><h2><span>04</span>필수 키워드<em>본문에 자연스럽게 녹여주세요</em></h2><div class="chips" data-tags="성수동카페 성수카페 성수머랭롤 성수크리스마스카페 라망드부케"></div></div>
+  <div class="sec"><h2><span>05</span>촬영 레퍼런스<em>눌러서 영상을 볼 수 있어요</em></h2><div class="refs" data-refs></div></div>
+  <div class="sec"><h2><span>06</span>매장 바로가기</h2><div class="links" data-links></div></div>
+  <p class="thanks">바쁘신 와중에 소중한 시간 내어 방문해 주셔서 진심으로 감사드려요.</p>
+</section>
+
+<section class="view" id="v-xhs" lang="zh-CN" hidden>
+  <div class="top"><span>小红书</span><a href="./">全部指南</a></div>
+  <div class="hd"><h1>小红书发布指南</h1><p>圣水洞圣诞咖啡厅 · 到店后小红书发布说明</p></div>
+  <div class="must"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#E9C46A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l4 5h-2l4 5h-2.5l3.5 5H5l3.5-5H6l4-5H8z"/><path d="M12 18v3"/></svg><div><small>请务必</small><b>请务必在圣诞树前拍照后再发布，非常感谢</b></div></div>
+  <div class="sec"><h2><span>01</span>内容形式</h2><ul class="b">
+    <li>封面请选用<b>圣诞树、蛋白霜卷或糖球</b>其中一张，<b>竖版3:4</b>效果最好哦</li>
+    <li>图文或视频都可以，如果有短视频就更好啦</li>
+    <li>请用真实探店分享的语气来写，自然的体验分享更受欢迎</li></ul></div>
+  <div class="sec"><h2><span>02</span>请务必写上<em>中国游客最关心的信息</em></h2><dl class="info" style="margin:0">
+    <div><dt>交通</dt><dd>地铁 ○号线○○站○号出口，步行约○分钟</dd></div>
+    <div><dt>人均</dt><dd>约 ○○韩元</dd></div>
+    <div><dt>定位</dt><dd>请添加店铺定位</dd></div></dl></div>
+  <div class="sec"><h2><span>03</span>发布时间</h2><div class="tiles"><div class="tile"><small>发布期限</small><b>到店后3天内</b></div><div class="tile"><small>最晚截止</small><b class="r">12月13日（周日）前</b></div></div><p class="note">为了让更多朋友能在圣诞季来店，麻烦尽快发布哦</p></div>
+  <div class="sec"><h2><span>04</span>必加话题<em>点击即可复制</em></h2><div class="chips" data-tags="#首尔咖啡厅 #圣水洞咖啡厅 #首尔圣诞 #蛋白霜卷 #韩国旅行 #라망드부케" data-zh></div></div>
+  <div class="sec"><h2><span>05</span>拍摄参考<em>点击即可观看视频</em></h2><div class="refs" data-refs data-zh></div></div>
+  <div class="sec"><h2><span>06</span>店铺链接</h2><div class="links" data-links data-zh></div></div>
+  <p class="thanks">感谢您百忙之中抽空到店，祝您度过温暖愉快的时光</p>
+</section>
+
+<section class="view" id="v-reels" hidden>
+  <div class="top"><span>REELS · 유료 협업</span><a href="./">전체 가이드</a></div>
+  <div class="hd"><h1>릴스 촬영 가이드</h1><p>아래 두 가지 구성 중 편하신 방향으로 촬영해 주세요</p></div>
+  <div class="sec"><h2><span>01</span>촬영 구성<em>하나를 골라주세요</em></h2><div class="types">
+    <div class="ty a"><small>TYPE A</small><h3>공간 촬영형</h3><p>크리스마스 트리가 주인공</p><ol><li>트리 전체가 보이는 장면으로 시작</li><li>트리 앞에서 인물 컷</li><li>트리 장식을 가까이 담기</li><li>트리를 배경으로 디저트 한 컷</li></ol></div>
+    <div class="ty"><small>TYPE B</small><h3>디저트 촬영형</h3><p>머랭롤 또는 슈가볼 위주</p><ol><li>디저트 클로즈업으로 시작</li><li>자르거나 한입 먹는 장면</li><li>맛보고 자연스러운 리액션</li><li>트리가 보이는 자리에서 마무리</li></ol></div></div>
+    <p class="note">어떤 구성이든 마지막에 매장 이름과 '성수동' 위치를 자막으로 넣어주세요</p></div>
+  <div class="sec"><h2><span>02</span>업로드할 때</h2><ul class="b">
+    <li>매장 계정을 <b>공동 작업자(협업)</b>로 초대해 주세요</li>
+    <li>방문 후 3일 이내, 늦어도 <b style="color:var(--red)">12월 13일(일)까지</b> 업로드 부탁드려요</li></ul>
+    <div class="chips" style="margin-top:14px" data-tags="#성수동카페 #성수카페 #성수머랭롤 #성수크리스마스카페 #라망드부케"></div></div>
+  <div class="sec"><h2><span>03</span>촬영 레퍼런스<em>눌러서 영상을 볼 수 있어요</em></h2><div class="refs" data-refs></div></div>
+  <div class="sec"><h2><span>04</span>매장 바로가기</h2><div class="links" data-links></div></div>
+  <p class="thanks">함께해 주셔서 진심으로 감사드려요. 따뜻하고 즐거운 촬영 되세요.</p>
+</section>
+
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+/* 매장 링크: 주소가 비어 있으면 '링크 준비 중'으로 표시돼요 */
+const LINKS=[
+ {ko:"매장 인스타그램",zh:"店铺 Instagram",url:"https://www.instagram.com/lamant_de_bouquet/"},
+ {ko:"네이버 지도",zh:"Naver 地图",url:""}
+];
+/* 촬영 레퍼런스 영상 (인스타그램 릴스, 추적용 꼬리표를 뗀 짧은 주소) · img: 릴스 표지 썸네일 파일 (비어 있으면 재생 아이콘만) */
+const REFS=[
+ {ko:"트리 촬영 레퍼런스",zh:"圣诞树拍摄参考",url:"https://www.instagram.com/reel/DgkQXWXK2Yc/",img:"ref-tree.jpg"},
+ {ko:"마틸다 케이크 촬영 레퍼런스",zh:"玛蒂尔达蛋糕拍摄参考",url:"https://www.instagram.com/reel/DeBOzndTNSC/",img:"ref-matilda.jpg"},
+ {ko:"슈가볼 촬영 레퍼런스",zh:"糖球拍摄参考",url:"https://www.instagram.com/reel/DgOF9XLsien/",img:"ref-sugarball.jpg"},
+ {ko:"눈사람 모찌 촬영 레퍼런스",zh:"雪人麻薯拍摄参考",url:"https://www.instagram.com/reel/DgMf-07Mwzx/",img:"ref-snowman.jpg"}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const toastEl=document.getElementById("toast");let tt=0;
+const toast=t=>{toastEl.textContent=t;toastEl.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>toastEl.classList.remove("on"),1600)};
+document.querySelectorAll("[data-tags]").forEach(box=>{const zh=box.hasAttribute("data-zh");const tags=box.dataset.tags.split(" ");
+ box.innerHTML=tags.map(t=>`<button class="tag" type="button" data-copy="${esc(t)}">${esc(t)}</button>`).join("");
+ box.insertAdjacentHTML("afterend",`<button class="copyall" type="button" data-copy="${esc(tags.join(" "))}">${zh?"全部复制":"전체 복사"}</button>`)});
+document.querySelectorAll("[data-links]").forEach(box=>{const zh=box.hasAttribute("data-zh");
+ box.innerHTML=LINKS.map(l=>l.url?`<a class="lk" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(zh?l.zh:l.ko)}<span>${zh?"打开":"열기"} ›</span></a>`:`<span class="lk wait">${esc(zh?l.zh:l.ko)}<span>${zh?"链接准备中":"링크 준비 중"}</span></span>`).join("")});
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-copy]");if(!b)return;const zh=!!b.closest("[lang^=zh]");
+ try{await navigator.clipboard.writeText(b.dataset.copy);toast(zh?"已复制":"복사했어요")}catch(_){toast(zh?"请长按复制":"길게 눌러 복사해 주세요")}});
+document.querySelectorAll("[data-refs]").forEach(box=>{const zh=box.hasAttribute("data-zh");
+ box.innerHTML=REFS.map(l=>`<a class="rf" href="${esc(l.url)}" target="_blank" rel="noopener"><span class="th">${l.img?`<img src="${esc(l.img)}" alt="" loading="lazy">`:`<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="15" fill="rgba(0,0,0,.45)"/><path d="M12 9.5l8.5 5.5-8.5 5.5z" fill="#fff"/></svg>`}</span><span><b>${esc(zh?l.zh:l.ko)}</b><span class="go">${zh?"去看视频 ›":"링크 보러 가기 ›"}</span></span></a>`).join("")});
+const VIEWS=["instagram","blog","xhs","reels"];const FIXED=document.documentElement.dataset.view||"";
+function show(){const h=FIXED||location.hash.slice(1);const v=VIEWS.includes(h)?h:"home";
+ document.querySelectorAll(".view").forEach(s=>s.hidden=s.id!=="v-"+v);
+ document.documentElement.lang=v==="xhs"?"zh-CN":"ko";window.scrollTo(0,0)}
+addEventListener("hashchange",show);show();
+}
+</script>
+</body>
+</html>
